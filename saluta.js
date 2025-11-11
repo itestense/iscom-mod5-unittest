@@ -3,3 +3,5 @@ function saluta(persone) {
         console.log("Ciao, " + persona + "!");
     });
 }
+
+module.exports = { saluta };
